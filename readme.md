@@ -32,5 +32,5 @@ All the files for this assignment will be found in the GitHub classroom ***prove
 
 ## Submission
 You need to submit the following for this assignment:
-* Make sure all of your changes are committed and pushed to the `main` branch of your **byui-cse-212-master-w26-prove-04-prove-04** repository
+* Make sure all of your changes are committed and pushed to the `main` branch of your **w26-prove-04-einfanger-main** repository
 * Submit a link to your repository in I-Learn
